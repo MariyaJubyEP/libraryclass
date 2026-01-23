@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% load crispy_forms_tags %}
+{% block content %}
+<div class="container w-50 p-5 mt-5 border border-3 border-primary">
+<h1 style="text-align:center; color:blue; border:2px solid black;padding:10px; width:300px; margin:20px auto;">
+  EDIT</h1>
+<form method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+
+        {{form|crispy}}
+            <input type="submit" class="btn btn-primary">
+
+
+</form>
+</div>
+
+{% endblock %}

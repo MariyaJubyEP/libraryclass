@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+{% load crispy_forms_tags %}
+{% block content %}
+<!--<h1 style="text-align:center; color:blue; border:2px solid black;padding:10px; width:300px; margin:20px auto;">-->
+<!--  ADDBOOKS</h1>-->
+<div class="container w-50 p-5 mt-5 border border-3 border-primary">
+
+      <h3 class="text-center text-success">Addbooks</h3>
+<form method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+
+        {{form|crispy}}
+            <input type="submit" class="btn btn-primary">
+
+
+</form>
+<!--      <div class="mb-3 mt-3">-->
+<!--            <h3 class="text-center text-success">Sum Is {{result}}</h3>-->
+
+<!--      </div>-->
+
+
+</div>
+
+
+
+{% endblock %}
+
+
+
+
+<!--<!DOCTYPE html>-->
+<!--{% load static %}-->
+<!--<html lang="en">-->
+<!--<head>-->
+<!--    <meta charset="UTF-8">-->
+<!--    <title>Title</title>-->
+<!--    <link rel="stylesheet" href="{% static 'css/style.css'%}">-->
+<!--</head>-->
+<!--<body>-->
+<!--<h1>ADD BOOKS</h1>-->
+<!--&lt;!&ndash;<img src="{% static 'images/img.jpg' %}" height="500px" width="100%">&ndash;&gt;-->
+<!--</body>-->
+<!--</html>-->

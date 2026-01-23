@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container w-50 p-5 mt-5 border border-3 border-primary">
+<h1 style="text-align:center; color:blue; border:2px solid black;padding:10px; width:300px; margin:20px auto;">
+  DETAILS</h1>
+<table class="table bordered" cellpadding="10" cellspacing="0"
+       style="margin:auto; border-collapse:collapse; width:80%; text-align:center;">
+    <tr>
+        <th>TITLE</th>
+        <td>{{book.title}}</td>
+    </tr>
+    <tr>
+        <th>AUTHOR</th>
+        <td>{{book.author}}</td>
+    </tr>
+    <tr>
+        <th>PRICE</th>
+        <td>{{book.price}}</td>
+    </tr>
+    <tr>
+        <th>PAGES</th>
+        <td>{{book.pages}}</td>
+    </tr>
+    <tr>
+        <th>Language</th>
+        <td>{{book.language}}</td>
+    </tr>
+    <tr>
+        <th>Image</th>
+        <td>
+            {% if book.image %}
+                <img src="{{ book.image.url }}" width="80" height="100">
+
+            {% endif %}
+        </td>
+    </tr>
+</table>
+
+</div>
+
+
+
+
+{% endblock %}
